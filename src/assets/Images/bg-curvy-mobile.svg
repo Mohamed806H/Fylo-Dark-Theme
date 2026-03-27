@@ -1,0 +1,30 @@
+<svg viewBox="0 0 340 505" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="340.000000" height="505.000000" fill="none" customFrame="#000000">
+	<mask id="mask_0" width="340.000000" height="141.000000" x="0.000000" y="0.000000" maskUnits="userSpaceOnUse">
+		<g filter="url(#pixso_custom_mask_type_luminance)">
+			<g id="b">
+				<path id="a" d="M0 0L340 0L340 141L0 141L0 0Z" fill="rgb(255,255,255)" fill-rule="evenodd" />
+			</g>
+		</g>
+	</mask>
+	<defs>
+		<clipPath id="clipPath_0">
+			<rect width="340.000000" height="141.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<filter id="pixso_custom_mask_type_luminance">
+			<feColorMatrix type="matrix" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1 0 " />
+		</filter>
+	</defs>
+	<g id="bg-curvy-mobile">
+		<g id="Group 19">
+			<g id="bg-curvy-mobile 1" clip-path="url(#clipPath_0)" customFrame="url(#clipPath_0)">
+				<rect id="bg-curvy-mobile 1" width="340.000000" height="141.000000" x="0.000000" y="0.000000" />
+				<g id="Group 18">
+					<g id="mask" mask="url(#mask_0)">
+						<path id="Vector 1" d="M0 128.937C20.5886 127.268 39.9378 113.247 58.0484 86.874C85.214 47.314 79.3306 32.756 124.433 46.312C169.536 59.868 165.693 50.989 194.694 19.664C223.694 -11.661 242.517 -4.49302 260.196 33.576C277.875 71.646 310.196 80.84 340.341 94.82C360.437 104.14 360.437 1390.87 340.341 3955L0 3955L0 128.937Z" fill="rgb(24,31,43)" fill-rule="evenodd" />
+					</g>
+				</g>
+			</g>
+		</g>
+		<rect id="Rectangle 15" width="340.000000" height="364.000000" x="0.000000" y="141.000000" fill="rgb(24,31,43)" />
+	</g>
+</svg>
