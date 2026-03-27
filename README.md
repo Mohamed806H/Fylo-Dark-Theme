@@ -4,9 +4,9 @@ This is a solution to the Fylo dark theme landing page challenge on Frontend Men
 
 🔗 Links
 
-    Live Preview: [View Project Demo](https://kyootae.github.io/fylo-dark-theme-landing-page-master/)
+    Live Preview: [View Project Demo]([https://fylo-dark-theme-75y4567.netlify.app/]
 
-    Frontend Mentor Solution: [View My Solution](https://www.frontendmentor.io/solutions/fylo-dark-theme-landing-page-master-Y2811X5l7)
+    Frontend Mentor Solution: [View My Solution](https://www.frontendmentor.io/solutions/fylo-dark-theme-landing-page-with-tailwind-css-react-js-and-vite-ccRO-P66u9)
 
 🚀 Features
 
@@ -47,11 +47,8 @@ In this project, I implemented several advanced front-end patterns:
 📸 Screenshots
 Desktop View
 
-    Add your desktop screenshot here
+    ![preview](https://github.com/user-attachments/assets/bf540850-7f00-4ec1-be89-4cbf6d161eb3)
 
-Mobile View
-
-    Add your mobile screenshot here
 
 👤 Author
 
